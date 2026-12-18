@@ -194,8 +194,8 @@ export default function BusinessPulse({ darkMode }) {
                   <div className="flex items-center gap-1.5 truncate">
                     <Lock size={12} className="text-emerald-400 shrink-0" />
                     <span className="text-slate-500 text-[11px] sm:text-xs">https://</span>
-                    <span className="text-slate-200 text-[11px] sm:text-xs font-medium">cloud.bhojanbandhu.com</span>
-                    <span className="text-[#068aca] text-[11px] sm:text-xs">/live-pulse</span>
+                    <span className="text-slate-200 text-[11px] sm:text-xs font-medium">bhojanbandhu.in</span>
+                    {/* <span className="text-[#068aca] text-[11px] sm:text-xs">/live-pulse</span> */}
                   </div>
                   <span className="hidden sm:inline-block text-[10px] text-emerald-400 font-sans font-medium px-1.5 py-0.5 rounded bg-emerald-500/15 border border-emerald-500/20 shrink-0 ml-2">
                     24ms
