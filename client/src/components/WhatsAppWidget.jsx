@@ -20,7 +20,7 @@ export default function WhatsAppWidget() {
   const waLink = `https://wa.me/${number}?text=${encodeURIComponent(MESSAGE)}`
 
   return (
-    <div className="fixed left-4 bottom-6 z-[90] flex flex-col items-start gap-3 print:hidden">
+    <div className="fixed left-3 bottom-3 sm:left-4 sm:bottom-4 xl:bottom-6 z-[90] flex flex-col items-start gap-3 print:hidden">
       <AnimatePresence>
         {open && (
           <motion.div
@@ -28,7 +28,7 @@ export default function WhatsAppWidget() {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 12, scale: 0.95 }}
             transition={{ duration: 0.2, ease: [0.16, 1, 0.3, 1] }}
-            className="w-72 rounded-2xl overflow-hidden shadow-2xl border border-[#128C7E]/25 bg-white origin-bottom-left"
+            className="w-72 max-w-[calc(100vw-1.5rem)] rounded-2xl overflow-hidden shadow-2xl border border-[#128C7E]/25 bg-white origin-bottom-left"
           >
             <div className="bg-[#075E54] px-4 py-3 flex items-center gap-3">
               <div className="w-10 h-10 rounded-full bg-[#25D366] flex items-center justify-center shrink-0">
@@ -72,19 +72,19 @@ export default function WhatsAppWidget() {
       <button
         onClick={() => setOpen((v) => !v)}
         aria-label={open ? 'Close WhatsApp widget' : 'Chat on WhatsApp'}
-        className="group relative flex items-center gap-2 pl-3 pr-4 py-3 rounded-full bg-[#25D366] hover:bg-[#1EBE5A] text-white shadow-lg shadow-emerald-600/30 transition-all duration-200 hover:-translate-y-0.5"
+        className="group relative flex items-center gap-2 p-2.5 sm:p-3 xl:pl-3 xl:pr-4 xl:py-3 rounded-full bg-[#25D366] hover:bg-[#1EBE5A] text-white shadow-lg shadow-emerald-600/30 transition-all duration-200 hover:-translate-y-0.5"
       >
         {!open && (
           <span className="absolute inset-0 rounded-full bg-[#25D366] animate-ping opacity-20 group-hover:animate-none" />
         )}
         {open ? (
-          <svg viewBox="0 0 24 24" className="w-6 h-6 relative fill-white" aria-hidden="true">
+          <svg viewBox="0 0 24 24" className="w-5 h-5 sm:w-6 sm:h-6 relative fill-white" aria-hidden="true">
             <path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z" />
           </svg>
         ) : (
-          <WhatsAppIcon className="w-6 h-6 relative fill-white" />
+          <WhatsAppIcon className="w-5 h-5 sm:w-6 sm:h-6 relative fill-white" />
         )}
-        <span className="hidden sm:inline text-sm font-semibold relative">Chat with us</span>
+        <span className="hidden xl:inline text-sm font-semibold relative">Chat with us</span>
       </button>
     </div>
   )

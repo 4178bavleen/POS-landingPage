@@ -64,7 +64,7 @@ export default function Footer({ darkMode }) {
 
   return (
     <footer className="border-t border-slate-800/60 dark:border-white/[0.08] transition-colors">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-24 2xl:pb-8">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-10 md:gap-8">
           {/* Brand & Contact */}
           <div className="col-span-2 md:col-span-1">

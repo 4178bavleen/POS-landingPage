@@ -250,7 +250,7 @@ export default function Navbar({ darkMode, setDarkMode }) {
                       animate={{ opacity: 1, y: 0, scale: 1 }}
                       exit={{ opacity: 0, y: 8, scale: 0.96 }}
                       transition={{ duration: 0.18, ease: 'easeOut' }}
-                      className={`absolute top-full left-0 mt-2 w-80 p-2 rounded-2xl border shadow-2xl backdrop-blur-2xl z-50 ${
+                      className={`absolute top-full left-0 mt-2 w-80 p-2 rounded-2xl border shadow-2xl backdrop-blur-2xl z-50 before:content-[''] before:absolute before:-top-2 before:left-0 before:right-0 before:h-2 ${
                         darkMode
                           ? 'bg-dark-canvas/95 border-dark-border text-dark-text'
                           : 'bg-white/95 border-slate-200 text-slate-900'
@@ -345,7 +345,7 @@ export default function Navbar({ darkMode, setDarkMode }) {
                       animate={{ opacity: 1, y: 0, scale: 1 }}
                       exit={{ opacity: 0, y: 8, scale: 0.96 }}
                       transition={{ duration: 0.18, ease: 'easeOut' }}
-                      className={`absolute top-full left-0 mt-2 w-[26rem] p-2 rounded-2xl border shadow-2xl backdrop-blur-2xl z-50 ${
+                      className={`absolute top-full left-0 mt-2 w-[26rem] p-2 rounded-2xl border shadow-2xl backdrop-blur-2xl z-50 before:content-[''] before:absolute before:-top-2 before:left-0 before:right-0 before:h-2 ${
                         darkMode
                           ? 'bg-dark-canvas/95 border-dark-border text-dark-text'
                           : 'bg-white/95 border-slate-200 text-slate-900'
