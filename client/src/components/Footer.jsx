@@ -64,7 +64,7 @@ export default function Footer({ darkMode }) {
 
   return (
     <footer className="border-t border-slate-800/60 dark:border-white/[0.08] transition-colors">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-24 2xl:pb-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-24 sm:pb-8">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-10 md:gap-8">
           {/* Brand & Contact */}
           <div className="col-span-2 md:col-span-1">
@@ -161,9 +161,9 @@ export default function Footer({ darkMode }) {
         </div>
 
         {/* Bottom */}
-        <div className="mt-12 pt-6 border-t border-slate-800/40 dark:border-white/[0.06] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+        <div className="mt-12 pt-6 border-t border-slate-800/40 dark:border-white/[0.06] flex flex-col items-center justify-center gap-3 text-center text-xs">
           <p className={darkMode ? 'text-slate-500' : 'text-slate-400'}>
-            <span className="font-semibold text-[#068aca]"> Bhojan Bandhu | Product of Vibrantick Infotech Solutions</span>
+            <span className="font-semibold text-[#068aca]">Bhojan Bandhu | Product of Vibrantick Infotech Solutions</span>
           </p>
           <div className="flex items-center gap-4 sm:gap-6 flex-wrap justify-center">
             <button
