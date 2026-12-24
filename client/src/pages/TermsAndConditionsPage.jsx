@@ -138,7 +138,7 @@ const sections = [
       'In accordance with the Information Technology Act 2000 and consumer protection guidelines, our designated Grievance Officer details are published below for any queries or escalation regarding these terms:',
       'Company: Vibrantick Infotech Solutions (Bhojan Bandhu POS)',
       'Grievance / Legal Desk Email: support@bhojanbandhu.in',
-      'Support Helpline: +91 9870443528',
+      'Support Helpline: +91 8699943528',
       'Operating Hours: Monday – Friday, 10:00 AM – 7:00 PM IST',
     ],
   },

@@ -98,13 +98,13 @@ export default function Footer({ darkMode }) {
                 <span>support@bhojanbandhu.in</span>
               </a>
               <a
-                href="tel:+919870443528"
+                href="tel:+918699943528"
                 className={`flex items-center gap-2.5 hover:text-[#068aca] transition-colors ${
                   darkMode ? 'text-slate-400' : 'text-slate-600'
                 }`}
               >
                 <Phone size={14} className="text-[#068aca]" />
-                <span>+91 9870443528</span>
+                <span>+91 8699943528</span>
               </a>
             </div>
           </div>

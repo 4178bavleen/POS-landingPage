@@ -138,7 +138,7 @@ const sections = [
       'Company: Vibrantick Infotech Solutions (Bhojan Bandhu POS)',
       'Attention: Data Protection & Grievance Officer',
       'Email: support@bhojanbandhu.in',
-      'Helpline: +91 9870443528',
+      'Helpline: +91 8699943528',
       'Resolution Timeline: All bona fide privacy inquiries will be acknowledged within 48 business hours and resolved in accordance with statutory guidelines.',
     ],
   },
